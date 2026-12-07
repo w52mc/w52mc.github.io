@@ -1987,7 +1987,8 @@ expand_file_tree = false
 head = []
 menu_desktop = []
 menu_mobile = []
-profile = []
+# 首页顶部插入 GitHub 贡献贪吃蛇
+profile = ["custom/profile.html"]
 aside = []
 comment = []
 footer = []
