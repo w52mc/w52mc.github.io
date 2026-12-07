@@ -1,8 +1,8 @@
 # Generate GitHub contribution snake animation.
 # 生成贪吃蛇 SVG 并推送到 output 分支，博客通过 raw.githubusercontent.com 引用。
 # 输出地址：
-#   https://raw.githubusercontent.com/w52mc/blog-hugo/output/github-contribution-grid-snake.svg
-#   https://raw.githubusercontent.com/w52mc/blog-hugo/output/github-contribution-grid-snake-dark.svg
+#   https://raw.githubusercontent.com/w52mc/w52mc.github.io/output/github-contribution-grid-snake.svg
+#   https://raw.githubusercontent.com/w52mc/w52mc.github.io/output/github-contribution-grid-snake-dark.svg
 name: Generate Snake Animation
 
 on:

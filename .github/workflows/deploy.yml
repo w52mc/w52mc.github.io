@@ -1,0 +1,60 @@
+# 构建 Hugo 站点并部署到 GitHub Pages（用户主仓 w52mc.github.io）
+# 主题 v1.0.0-rc 需要 Dart Sass，因此单独安装 sass-embedded（含 --embedded 协议的二进制）。
+name: Deploy Hugo to Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout (with theme submodule and full git history)
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+          fetch-depth: 0
+
+      - name: Setup Hugo extended
+        uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: "0.171.1"
+          extended: true
+
+      - name: Setup Dart Sass
+        run: npm install -g sass-embedded
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Build
+        run: hugo --gc --minify
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
