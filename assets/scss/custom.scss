@@ -4,9 +4,12 @@
 /// 自定义样式入口，FixIt 主题自动编译此文件。
 /// ==========================================================================
 
+@use "core/mixins" as *;
+
 // ————————————————————————————————————————————————————————————
 // GitHub 贡献贪吃蛇（首页顶部）
 // SVG 由 .github/workflows/snake.yml 定时生成并推送到 output 分支。
+// 配色为 FixIt 品牌橙，浅色/深色模式自动切换（含跟随系统）。
 // ————————————————————————————————————————————————————————————
 .home-profile {
   display: flex;
@@ -28,7 +31,7 @@
       display: none;
     }
 
-    [data-theme-mode='dark'] & {
+    @include dark-mode {
       .snake-light {
         display: none;
       }

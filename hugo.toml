@@ -1615,7 +1615,8 @@ social = true
 # Disclaimer (HTML format is supported).
 disclaimer = ""
 # Whether to show the contribution heatmap inside the home profile.
-contribution = true
+# 已关闭：首页顶部由 GitHub 贡献贪吃蛇替代，避免出现两块提交记录
+contribution = false
 # Whether the home profile fills the first screen height.
 fullscreen = false
 
