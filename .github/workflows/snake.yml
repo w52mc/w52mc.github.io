@@ -25,8 +25,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=#ff7359&color_dots=#ebedf0,#ffddd1,#ffc3ab,#ffa180,#ff7359
-            dist/github-contribution-grid-snake-dark.svg?color_snake=#ff7359&color_dots=#252c36,#4a322b,#7a4230,#b34f35,#ff7359
+            dist/github-contribution-grid-snake.svg?color_snake=%23ff7359&color_dots=%23ebedf0,%23ffddd1,%23ffc3ab,%23ffa180,%23ff7359
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%23ff7359&color_dots=%23252c36,%234a322b,%237a4230,%23b34f35,%23ff7359
 
       # SVG 将发布在 output 分支：
       # https://raw.githubusercontent.com/<owner>/<repo>/output/<file>
