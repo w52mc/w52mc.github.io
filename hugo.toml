@@ -1607,7 +1607,7 @@ avatar_menu = ""
 # Title shown in home page (HTML format is supported).
 title = "W的博客"
 # Subtitle shown in home page (HTML format is supported).
-subtitle = "克制和专注"
+subtitle = "少则得，多则惑"
 # Whether to use typeit animation for subtitle.
 typeit = true
 # Whether to show social links.
