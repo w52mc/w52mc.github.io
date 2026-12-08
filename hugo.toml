@@ -807,7 +807,7 @@ auto = true
 position = "end"
 # Supersede `markup.tableOfContents` settings.
 ordered = false
-start_level = 2
+start_level = 1
 end_level = 6
 # Whether to decrease the H1 heading level in content.
 decrease_h1 = false
