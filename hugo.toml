@@ -1060,7 +1060,7 @@ edit = true
 # Whether to show link to report issue (requires git_info.repo).
 report = true
 # Open in editor protocol (e.g. "vscode", "trae" etc.), empty to disable.
-editor = "vscode"
+editor = ""
 
 # Social share links in post page.
 [params.share]
