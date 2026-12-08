@@ -1504,7 +1504,7 @@ license = ""
 
 # Whether to show Hugo and theme info.
 [params.footer.powered]
-enable = true
+enable = false
 hugo_logo = false
 theme_logo = false
 
