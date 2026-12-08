@@ -1052,7 +1052,7 @@ mode = "static"
 # Post footer link configuration.
 [params.post_link]
 # Whether to show link to Raw Markdown content.
-markdown = true
+markdown = false
 # Whether to show link to view source code (requires git_info.repo).
 source = true
 # Whether to show link to edit the post (requires git_info.repo).
@@ -1064,7 +1064,7 @@ editor = "vscode"
 
 # Social share links in post page.
 [params.share]
-enable = true
+enable = false
 Twitter = true
 Facebook = true
 Linkedin = false
