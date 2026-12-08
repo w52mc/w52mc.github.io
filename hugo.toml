@@ -1983,25 +1983,6 @@ expand_details = true
 expand_file_tree = false
 
 # Custom partials configuration.
-# Custom partials must be stored in the /layouts/_partials/ directory.
-# Depends on open custom blocks https://fixit.lruihao.cn/references/blocks/.
-[params.custom_partials]
-head = []
-menu_desktop = []
-menu_mobile = []
-profile = []
-aside = []
-comment = []
-footer = []
-widgets = []
-assets = []
-post_toc_before = []
-post_toc_after = []
-post_content_before = []
-post_content_after = []
-post_footer_before = []
-post_footer_after = []
-
 # SCSS variables customization via config.
 # Leave empty to use the theme default value (defined in scss-vars.html).
 # Note: Color values must use hex format (e.g. "#ff0000"), CSS named colors (e.g. "red") are not supported.

@@ -11,3 +11,14 @@
 .post-meta .author {
   font-size: 0.875rem;
 }
+
+// ————————————————————————————————————————————————————————————
+// 页脚随机古诗词（今日诗词 API，由 assets/js/custom.js 动态插入）
+// ————————————————————————————————————————————————————————————
+.footer-container .footer-poem {
+  margin-top: 0.75rem;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: inherit;
+  opacity: 0.65;
+}
