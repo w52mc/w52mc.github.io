@@ -1453,7 +1453,7 @@ blur = false
 # URL of the logo.
 logo = ""
 # Title name.
-name = "思考、行动、总结"
+name = "W的博客"
 # You can add extra information before the name (HTML format is supported), such as icons.
 pre = ""
 # You can add extra information after the name (HTML format is supported), such as icons.
@@ -1601,17 +1601,19 @@ only_first_page = false
 # Gravatar email for preferred avatar in home page.
 gravatar_email = ""
 # URL of avatar shown in home page, default is author's avatar.
-avatar_url = ""
+avatar_url = "images/avatar.png"
 # Identifier of avatar menu link.
 avatar_menu = ""
 # Title shown in home page (HTML format is supported).
-title = "W的博客"
+# 头像已替代首页标题（站点名显示在左上角头部）
+title = ""
 # Subtitle shown in home page (HTML format is supported).
 subtitle = "少则得，多则惑"
 # Whether to use typeit animation for subtitle.
 typeit = true
 # Whether to show social links.
-social = true
+# 关闭：首页资料区不显示 RSS 等社交图标
+social = false
 # Disclaimer (HTML format is supported).
 disclaimer = ""
 # Whether to show the contribution heatmap inside the home profile.
