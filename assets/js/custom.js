@@ -6,7 +6,7 @@
 
 // ————————————————————————————————————————————————————————————
 // 页脚随机古诗词（今日诗词 API：https://v1.jinrishici.com/）
-// 动态插入到 .footer-container 最尾部，接口失败时移除节点
+// 动态插入到版权信息上方，接口失败时移除节点
 // ————————————————————————————————————————————————————————————
 (function () {
   var container = document.querySelector(".footer-container");
@@ -15,7 +15,13 @@
   var el = document.createElement("div");
   el.className = "footer-poem";
   el.setAttribute("aria-hidden", "true");
-  container.appendChild(el);
+
+  var bottom = container.querySelector(".footer-bottom");
+  if (bottom) {
+    container.insertBefore(el, bottom);
+  } else {
+    container.appendChild(el);
+  }
 
   fetch("https://v1.jinrishici.com/all")
     .then(function (r) {
