@@ -11,7 +11,7 @@
 # -------------------------------------------------------------------------------------
 
 # Website title.
-title = "我的博客"
+title = "W的博客"
 # Hostname (and path) to the root.
 baseURL = "https://w52mc.github.io/"
 # Theme list.
@@ -1605,7 +1605,7 @@ avatar_url = ""
 # Identifier of avatar menu link.
 avatar_menu = ""
 # Title shown in home page (HTML format is supported).
-title = "我的博客"
+title = "W的博客"
 # Subtitle shown in home page (HTML format is supported).
 subtitle = "记录与分享"
 # Whether to use typeit animation for subtitle.
