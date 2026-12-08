@@ -1454,7 +1454,7 @@ blur = false
 # URL of the logo.
 logo = ""
 # Title name.
-name = "W的博客"
+name = "W's Blog"
 # You can add extra information before the name (HTML format is supported), such as icons.
 pre = ""
 # You can add extra information after the name (HTML format is supported), such as icons.
