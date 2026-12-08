@@ -637,7 +637,7 @@ end_flag = ""
 #    With the `author = "authors"` taxonomy registered, this also creates
 #    `/authors/<key>/` archive pages via the generic taxonomy templates.
 [params.author]
-name = "Author"
+name = "W"
 email = ""
 link = ""
 avatar = ""
