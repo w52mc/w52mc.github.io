@@ -14,6 +14,8 @@
 title = "W的博客"
 # Hostname (and path) to the root.
 baseURL = "https://w52mc.github.io/"
+# 不在首页注入 Hugo generator meta 标签（SEO 精简）
+disableHugoGeneratorInject = true
 # Theme list.
 theme = ["FixIt"]
 # Determines default content language.
@@ -510,9 +512,9 @@ noJSConfigInAssets = true
 # Example: "0.4.X", "0.4.5", "v1.0.0" etc.
 version = "1.0.X"
 # Site description.
-description = "基于 Hugo 和 FixIt 主题的博客"
+description = "W 的个人博客，记录思考、行动与总结，分享学习方法与实践笔记。"
 # Site keywords.
-keywords = ["博客", "Hugo", "FixIt"]
+keywords = ["W的博客", "W's Blog", "个人博客", "思考", "行动", "总结", "读书笔记", "学习方法"]
 # Site default theme.
 # Available values: ["light", "dark", "auto"]
 default_theme = "auto"
@@ -544,7 +546,7 @@ tooltip = true
 author_archive = false
 # FixIt will, by default, inject a theme meta tag in the HTML head on the home page only.
 # You can turn it off, but we would really appreciate if you don't, as this is a good way to watch FixIt's popularity on the rise.
-disable_theme_inject = false
+disable_theme_inject = true
 
 # +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 # Page-level params
